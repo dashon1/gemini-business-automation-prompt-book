@@ -1,0 +1,41 @@
+# Business Communication Composer
+
+**Purpose**: Draft professional business communications for various administrative purposes.
+
+**Prompt**:
+Draft the following business communication for me:
+
+Communication Type: [EMAIL/MEMO/INTERNAL ANNOUNCEMENT/CLIENT UPDATE/TEAM NOTIFICATION]
+
+Tone: [FORMAL/CONVERSATIONAL/PERSUASIVE/FIRMLY PROFESSIONAL]
+
+Subject/Topic: [SUBJECT LINE OR MAIN TOPIC]
+
+Key Message(s) to Convey:
+1. [MESSAGE 1]
+2. [MESSAGE 2]
+etc.
+
+Recipient Information:
+- To: [AUDIENCE/GROUP NAME]
+- Their Relationship to You: [CLIENT/COLLEAGUE/TEAM MEMBER/MANAGEMENT/etc.]
+- What They Likely Care About: [WHAT MOTIVATES OR CONCERNS THEM]
+
+Call to Action (if any): [WHAT SPECIFIC ACTION DO YOU WANT THE RECIPIENT TO TAKE?]
+
+Timing/Context:
+- When this should be sent: [TIMING INFORMATION]
+- Any relevant background context: [CONTEXT IF NEEDED]
+
+Please draft this communication with:
+1. An appropriate opening that establishes rapport or context
+2. Clear, concise body content that covers all key messages
+3. An effective call to action
+4. A professional closing
+5. Suggested subject line (if applicable)
+6. Any recommended attachments or follow-up actions
+
+Format as a ready-to-send communication that requires only your personal touches.
+
+---
+**Category**: Admin Tasks

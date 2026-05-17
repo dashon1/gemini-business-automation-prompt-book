@@ -1,0 +1,47 @@
+# Project Timeline Generator
+
+**Purpose**: Transform project requirements into detailed, visual timelines with milestones and deliverables.
+
+**Prompt**:
+I need you to create a comprehensive project timeline for the following project. Please analyze the scope and create a realistic timeline with milestones, deliverables, and key dates.
+
+Project Name: [PROJECT NAME]
+Project Manager: [NAME]
+Start Date: [START DATE]
+Target End Date: [END DATE OR DEADLINE]
+Total Duration: [NUMBER OF WEEKS OR MONTHS]
+
+Project Overview:
+[Brief description of what the project entails]
+
+Key Deliverables:
+1. [DELIVERABLE 1]
+2. [DELIVERABLE 2]
+etc.
+
+Resources Available:
+- Team Size: [NUMBER OF PEOPLE]
+- Budget: [BUDGET IF APPLICABLE]
+- Key Team Members: [NAMES AND ROLES]
+
+Constraints and Risks:
+1. [CONSTRAINT OR RISK 1]
+2. [CONSTRAINT OR RISK 2]
+etc.
+
+Please create:
+
+1. A phased project timeline with distinct phases
+2. For each phase: start date, end date, key activities, and deliverables
+3. Major milestones with specific dates
+4. A Gantt-style visual representation using text/ASCII art
+5. Critical path items that cannot be delayed
+6. Buffer time recommendations for high-risk tasks
+7. Dependencies between tasks and phases
+8. Weekly breakdown of activities
+9. A project milestone tracker format
+
+Format this as a professional project management document.
+
+---
+**Category**: Admin Tasks

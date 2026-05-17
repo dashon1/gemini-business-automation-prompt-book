@@ -1,0 +1,61 @@
+# Policy and Procedure Document Draft
+
+**Purpose**: Create standardized policies and procedures for business operations.
+
+**Prompt**:
+I need you to draft a comprehensive policy and procedure document for the following business process:
+
+Document Type: [POLICY/PROCEDURE/GUIDELINES/OPERATING MANUAL]
+
+Title: [NAME OF THE POLICY OR PROCEDURE]
+
+Purpose Statement: [WHY THIS POLICY/PROCEDURE EXISTS]
+
+Scope: [WHO THIS APPLIES TO AND IN WHAT CIRCUMSTANCES]
+
+Key Stakeholders:
+- Primary Owner: [PERSON OR DEPARTMENT RESPONSIBLE]
+- Affected Parties: [WHO WILL BE IMPACTED BY THIS POLICY]
+- Approving Authority: [WHO MUST APPROVE THIS DOCUMENT]
+
+Process Overview:
+[Brief description of what this process involves]
+
+Step-by-Step Procedure:
+1. [STEP 1]
+2. [STEP 2]
+etc.
+
+Requirements and Standards:
+1. [REQUIREMENT 1]
+2. [REQUIREMENT 2]
+etc.
+
+Exceptions and Edge Cases:
+1. [EXCEPTION OR EDGE CASE 1]
+2. [EXCEPTION OR EDGE CASE 2]
+etc.
+
+Compliance and Documentation:
+- Required Records: [WHAT MUST BE DOCUMENTED]
+- Reporting Requirements: [ANY REQUIRED REPORTS OR REVIEWS]
+- Review Frequency: [HOW OFTEN SHOULD THIS BE REVIEWED]
+
+Please create a professional policy document that includes:
+
+1. Title and document metadata (version, date, owner, approval status)
+2. Purpose and scope statements
+3. Definitions of key terms
+4. Detailed step-by-step procedure
+5. Roles and responsibilities
+6. Requirements and standards
+7. Exceptions and how to handle them
+8. Documentation and compliance requirements
+9. Related documents and references
+10. Version history and approval signatures section
+
+Format this as a formal policy document following standard documentation conventions.
+
+---
+**Category**: Admin Tasks
+**Prompt #8 of 50**

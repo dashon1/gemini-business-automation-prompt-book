@@ -1,0 +1,41 @@
+# Sales Prospect Follow-Up Sequence
+
+**Purpose**: Create strategic follow-up email sequences that move prospects through your sales pipeline.
+
+**Prompt**:
+Design a complete email follow-up sequence for a prospect in the [STAGE OF SALES FUNNEL] stage. Create emails that build relationships, address objections, and move toward conversion.
+
+PROSPECT INFORMATION:
+- Prospect Name: [NAME]
+- Company: [COMPANY NAME]
+- Title/Role: [THEIR POSITION]
+- Industry: [INDUSTRY]
+- Company Size: [SIZE]
+- Their Primary Challenge: [WHAT PAIN POINT BROUGHT THEM TO YOU]
+
+SALES CONTEXT:
+- How they found you: [REFERRAL/PAID AD/CONTENT/CHILLED OUTBOUND]
+- Previous interactions: [MEETINGS, CALLS, EMAILS SO FAR]
+- Last contact date: [DATE OF LAST INTERACTION]
+- Current stage: [AWARENESS/CONSIDERATION/DECISION]
+- Deal value: [APPROXIMATE VALUE IF KNOWN]
+
+EMAIL SEQUENCE OVERVIEW:
+- Total emails in sequence: [NUMBER]
+- Frequency: [DAILY/EVERY 2-3 DAYS/WEEKLY]
+- Goal of sequence: [SPECIFIC GOAL]
+
+EMAIL 1: [FOLLOW-UP EMAIL - TITLE]
+- Timing: [WHEN TO SEND]
+- Subject Line Options: [3 OPTIONS]
+- Purpose: [WHAT THIS EMAIL SHOULD ACCOMPLISH]
+- Key Message: [CORE VALUE PROPOSITION]
+- Call to Action: [WHAT SPECIFIC ACTION YOU WANT]
+
+[Continue for each email in the sequence]
+
+Please create each email with complete body copy, subject line options, send timing recommendations, and a tracking spreadsheet format.
+
+---
+**Category**: Email Response
+**Prompt #31 of 50**

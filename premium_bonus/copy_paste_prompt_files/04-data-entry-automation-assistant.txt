@@ -1,0 +1,36 @@
+# Data Entry Automation Assistant
+
+**Purpose**: Transform unstructured data into organized, formatted spreadsheets or database-ready formats.
+
+**Prompt**:
+I have the following raw data that needs to be organized and formatted for [SPREADSHEET/DATABASE/REPORT] use. Please organize this data with appropriate categories, remove duplicates, and format it professionally.
+
+Raw Data:
+[PASTE YOUR UNSTRUCTURED DATA HERE]
+
+Data Type Examples:
+- Customer information
+- Product inventory
+- Financial transactions
+- Contact lists
+- Survey responses
+
+Please organize this data by:
+
+1. Identifying and removing any duplicate entries
+2. Categorizing information into logical groups
+3. Standardizing formats (dates, phone numbers, addresses, etc.)
+4. Creating a suggested structure with column headers
+5. Providing the data in both formatted list and tabular format
+
+Additional Requirements:
+[ANY SPECIFIC FORMATTING REQUIREMENTS]
+
+Please output:
+1. A clean, formatted version of the data
+2. Suggested column headers for spreadsheet use
+3. A summary of changes made (duplicates removed, format corrections, etc.)
+4. Any data quality issues that should be addressed
+
+---
+**Category**: Admin Tasks

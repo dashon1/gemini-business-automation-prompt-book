@@ -1,0 +1,1860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Business Automation Prompt Book | Turn Gemini Into Your Daily Business Assistant</title>
+    <meta name="description" content="50+ professional prompts to automate admin tasks, content repurposing, customer service, SOP creation, email responses, marketing planning, and workflow management.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ============================================
+           CSS CUSTOM PROPERTIES
+           ============================================ */
+        :root {
+            /* Primary Colors */
+            --color-primary: #6366f1;
+            --color-primary-dark: #4f46e5;
+            --color-primary-light: #818cf8;
+            --color-primary-bg: #eef2ff;
+            
+            /* Secondary Colors */
+            --color-secondary: #10b981;
+            --color-secondary-dark: #059669;
+            --color-secondary-light: #34d399;
+            
+            /* Accent Colors */
+            --color-accent: #f59e0b;
+            --color-accent-dark: #d97706;
+            
+            /* Neutrals */
+            --color-bg: #f8fafc;
+            --color-surface: #ffffff;
+            --color-text: #1e293b;
+            --color-text-secondary: #64748b;
+            --color-text-muted: #94a3b8;
+            --color-border: #e2e8f0;
+            --color-border-light: #f1f5f9;
+            
+            /* Status Colors */
+            --color-success: #10b981;
+            --color-warning: #f59e0b;
+            --color-error: #ef4444;
+            
+            /* Shadows */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            
+            /* Typography */
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            
+            /* Spacing */
+            --space-xs: 0.25rem;
+            --space-sm: 0.5rem;
+            --space-md: 1rem;
+            --space-lg: 1.5rem;
+            --space-xl: 2rem;
+            --space-2xl: 3rem;
+            --space-3xl: 4rem;
+            --space-4xl: 6rem;
+            
+            /* Border Radius */
+            --radius-sm: 0.375rem;
+            --radius-md: 0.5rem;
+            --radius-lg: 0.75rem;
+            --radius-xl: 1rem;
+            --radius-2xl: 1.5rem;
+            
+            /* Transitions */
+            --transition-fast: 150ms ease;
+            --transition-base: 200ms ease;
+            --transition-slow: 300ms ease;
+        }
+
+        /* ============================================
+           RESET & BASE STYLES
+           ============================================ */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--color-text);
+            background-color: var(--color-bg);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            color: var(--color-primary);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+
+        a:hover {
+            color: var(--color-primary-dark);
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        /* ============================================
+           UTILITY CLASSES
+           ============================================ */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-lg);
+        }
+
+        .container-narrow {
+            max-width: 800px;
+        }
+
+        .text-center { text-align: center; }
+        .text-left { text-align: left; }
+
+        .section {
+            padding: var(--space-4xl) 0;
+        }
+
+        .section-sm {
+            padding: var(--space-3xl) 0;
+        }
+
+        /* ============================================
+           TYPOGRAPHY
+           ============================================ */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--color-text);
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            font-size: clamp(1.25rem, 3vw, 1.75rem);
+        }
+
+        h4 {
+            font-size: 1.25rem;
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .text-secondary {
+            color: var(--color-text-secondary);
+        }
+
+        .text-muted {
+            color: var(--color-text-muted);
+        }
+
+        .lead {
+            font-size: 1.125rem;
+            line-height: 1.7;
+            color: var(--color-text-secondary);
+        }
+
+        /* ============================================
+           BUTTONS
+           ============================================ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-sm);
+            padding: 0.875rem 1.75rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: var(--radius-lg);
+            transition: all var(--transition-base);
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+            color: white;
+            box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px 0 rgba(99, 102, 241, 0.5);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: var(--color-surface);
+            color: var(--color-text);
+            border: 2px solid var(--color-border);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--color-primary);
+            color: var(--color-primary);
+        }
+
+        .btn-lg {
+            padding: 1.125rem 2.25rem;
+            font-size: 1.125rem;
+        }
+
+        .btn-sm {
+            padding: 0.625rem 1.25rem;
+            font-size: 0.875rem;
+        }
+
+        /* ============================================
+           NAVIGATION
+           ============================================ */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--color-border-light);
+            transition: all var(--transition-base);
+        }
+
+        .navbar.scrolled {
+            box-shadow: var(--shadow-md);
+        }
+
+        .navbar-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .navbar-logo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--color-text);
+        }
+
+        .navbar-logo svg {
+            width: 32px;
+            height: 32px;
+        }
+
+        .navbar-logo-accent {
+            color: var(--color-primary);
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: var(--space-xl);
+            list-style: none;
+        }
+
+        .navbar-links a {
+            color: var(--color-text-secondary);
+            font-weight: 500;
+            font-size: 0.9375rem;
+            transition: color var(--transition-fast);
+        }
+
+        .navbar-links a:hover {
+            color: var(--color-primary);
+        }
+
+        .navbar-cta {
+            display: flex;
+            align-items: center;
+            gap: var(--space-md);
+        }
+
+        @media (max-width: 768px) {
+            .navbar-links {
+                display: none;
+            }
+        }
+
+        /* ============================================
+           HERO SECTION
+           ============================================ */
+        .hero {
+            padding-top: calc(72px + var(--space-4xl));
+            padding-bottom: var(--space-4xl);
+            background: linear-gradient(180deg, var(--color-primary-bg) 0%, var(--color-bg) 100%);
+            overflow: hidden;
+        }
+
+        .hero-inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-4xl);
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 560px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-sm);
+            padding: 0.5rem 1rem;
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: 100px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--color-text-secondary);
+            margin-bottom: var(--space-lg);
+        }
+
+        .hero-badge-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--color-secondary);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .hero-title {
+            margin-bottom: var(--space-lg);
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: var(--color-text-secondary);
+            margin-bottom: var(--space-xl);
+            line-height: 1.7;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-md);
+            margin-bottom: var(--space-xl);
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: var(--space-2xl);
+            padding-top: var(--space-xl);
+            border-top: 1px solid var(--color-border);
+        }
+
+        .hero-stat {
+            text-align: left;
+        }
+
+        .hero-stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--color-text);
+        }
+
+        .hero-stat-label {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .hero-visual {
+            position: relative;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            background: var(--color-surface);
+            border-radius: var(--radius-2xl);
+            box-shadow: var(--shadow-xl);
+            padding: var(--space-lg);
+            border: 1px solid var(--color-border);
+        }
+
+        .hero-prompt-preview {
+            font-family: var(--font-mono);
+            font-size: 0.8125rem;
+            line-height: 1.6;
+            color: var(--color-text-secondary);
+            background: #1e293b;
+            color: #e2e8f0;
+            border-radius: var(--radius-lg);
+            padding: var(--space-lg);
+        }
+
+        .hero-prompt-preview-header {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            margin-bottom: var(--space-md);
+            padding-bottom: var(--space-md);
+            border-bottom: 1px solid #334155;
+        }
+
+        .hero-prompt-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .hero-prompt-dot:nth-child(1) { background: #ef4444; }
+        .hero-prompt-dot:nth-child(2) { background: #f59e0b; }
+        .hero-prompt-dot:nth-child(3) { background: #10b981; }
+
+        .hero-prompt-text {
+            white-space: pre-wrap;
+        }
+
+        .hero-prompt-highlight {
+            color: var(--color-accent);
+        }
+
+        .hero-floating-card {
+            position: absolute;
+            background: var(--color-surface);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            padding: var(--space-md);
+            border: 1px solid var(--color-border);
+        }
+
+        .hero-floating-card-1 {
+            top: -20px;
+            right: -30px;
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+        }
+
+        .hero-floating-card-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--color-secondary-light);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-secondary-dark);
+        }
+
+        .hero-floating-card-text {
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        .hero-floating-card-subtext {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+        }
+
+        @media (max-width: 1024px) {
+            .hero-inner {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-visual {
+                display: none;
+            }
+        }
+
+        /* ============================================
+           PROBLEM SECTION
+           ============================================ */
+        .problem-section {
+            background: var(--color-surface);
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--space-xl);
+        }
+
+        .problem-card {
+            padding: var(--space-xl);
+            background: var(--color-bg);
+            border-radius: var(--radius-xl);
+            border: 1px solid var(--color-border);
+            transition: all var(--transition-base);
+        }
+
+        .problem-card:hover {
+            border-color: var(--color-primary);
+            transform: translateY(-4px);
+        }
+
+        .problem-card-icon {
+            width: 48px;
+            height: 48px;
+            background: #fef2f2;
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: var(--space-lg);
+            color: var(--color-error);
+        }
+
+        .problem-card-title {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: var(--space-sm);
+        }
+
+        .problem-card-text {
+            color: var(--color-text-secondary);
+            font-size: 0.9375rem;
+        }
+
+        /* ============================================
+           WHAT'S INSIDE SECTION
+           ============================================ */
+        .whats-inside-section {
+            background: var(--color-bg);
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin: 0 auto var(--space-3xl);
+            text-align: center;
+        }
+
+        .section-label {
+            display: inline-block;
+            padding: 0.375rem 0.875rem;
+            background: var(--color-primary-bg);
+            color: var(--color-primary);
+            font-size: 0.8125rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border-radius: 100px;
+            margin-bottom: var(--space-md);
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: var(--space-lg);
+        }
+
+        .category-card {
+            background: var(--color-surface);
+            border-radius: var(--radius-xl);
+            padding: var(--space-xl);
+            border: 1px solid var(--color-border);
+            transition: all var(--transition-base);
+        }
+
+        .category-card:hover {
+            border-color: var(--color-primary-light);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .category-card-header {
+            display: flex;
+            align-items: center;
+            gap: var(--space-md);
+            margin-bottom: var(--space-lg);
+            padding-bottom: var(--space-lg);
+            border-bottom: 1px solid var(--color-border-light);
+        }
+
+        .category-card-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--color-primary-bg);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-primary);
+        }
+
+        .category-card-title {
+            font-size: 1.125rem;
+            font-weight: 600;
+        }
+
+        .category-card-count {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .category-card-description {
+            color: var(--color-text-secondary);
+            font-size: 0.9375rem;
+            margin-bottom: var(--space-md);
+        }
+
+        .category-card-features {
+            list-style: none;
+        }
+
+        .category-card-features li {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-sm);
+            font-size: 0.875rem;
+            color: var(--color-text-secondary);
+            padding: var(--space-xs) 0;
+        }
+
+        .category-card-features li svg {
+            width: 16px;
+            height: 16px;
+            color: var(--color-secondary);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .bonus-bar {
+            margin-top: var(--space-2xl);
+            padding: var(--space-xl);
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+            border-radius: var(--radius-xl);
+            color: white;
+            text-align: center;
+        }
+
+        .bonus-bar-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: var(--space-sm);
+        }
+
+        .bonus-bar-text {
+            opacity: 0.9;
+        }
+
+        /* ============================================
+           FEATURES SECTION
+           ============================================ */
+        .features-section {
+            background: var(--color-surface);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-xl);
+        }
+
+        .feature-card {
+            padding: var(--space-xl);
+        }
+
+        .feature-card-icon {
+            width: 56px;
+            height: 56px;
+            background: var(--color-primary-bg);
+            border-radius: var(--radius-xl);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: var(--space-lg);
+            color: var(--color-primary);
+        }
+
+        .feature-card-title {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: var(--space-sm);
+        }
+
+        .feature-card-text {
+            color: var(--color-text-secondary);
+            font-size: 0.9375rem;
+        }
+
+        /* ============================================
+           PRICING SECTION
+           ============================================ */
+        .pricing-section {
+            background: var(--color-primary-bg);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: var(--space-xl);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background: var(--color-surface);
+            border-radius: var(--radius-2xl);
+            padding: var(--space-2xl);
+            border: 2px solid var(--color-border);
+            position: relative;
+            transition: all var(--transition-base);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .pricing-card.featured {
+            border-color: var(--color-primary);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .pricing-card-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark));
+            color: white;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.375rem 0.875rem;
+            border-radius: 100px;
+        }
+
+        .pricing-card-header {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+            padding-bottom: var(--space-xl);
+            border-bottom: 1px solid var(--color-border-light);
+        }
+
+        .pricing-card-title {
+            font-size: 1.375rem;
+            font-weight: 700;
+            margin-bottom: var(--space-sm);
+        }
+
+        .pricing-card-description {
+            color: var(--color-text-secondary);
+            font-size: 0.9375rem;
+        }
+
+        .pricing-card-price {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+        }
+
+        .pricing-card-price-value {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--color-text);
+            line-height: 1;
+        }
+
+        .pricing-card-price-period {
+            color: var(--color-text-muted);
+            font-size: 1rem;
+        }
+
+        .pricing-card-features {
+            list-style: none;
+            margin-bottom: var(--space-xl);
+        }
+
+        .pricing-card-features li {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-sm);
+            padding: var(--space-sm) 0;
+            font-size: 0.9375rem;
+        }
+
+        .pricing-card-features li svg {
+            width: 20px;
+            height: 20px;
+            color: var(--color-secondary);
+            flex-shrink: 0;
+        }
+
+        .pricing-card-features li.disabled {
+            color: var(--color-text-muted);
+        }
+
+        .pricing-card-features li.disabled svg {
+            color: var(--color-text-muted);
+        }
+
+        .pricing-card-cta {
+            width: 100%;
+        }
+
+        .pricing-card-note {
+            text-align: center;
+            margin-top: var(--space-lg);
+            font-size: 0.8125rem;
+            color: var(--color-text-muted);
+        }
+
+        /* ============================================
+           FAQ SECTION
+           ============================================ */
+        .faq-section {
+            background: var(--color-bg);
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--color-surface);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--color-border);
+            margin-bottom: var(--space-md);
+            overflow: hidden;
+        }
+
+        .faq-item-question {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: var(--space-lg);
+            font-size: 1rem;
+            font-weight: 600;
+            text-align: left;
+            color: var(--color-text);
+            background: none;
+            cursor: pointer;
+            border: none;
+        }
+
+        .faq-item-question:hover {
+            color: var(--color-primary);
+        }
+
+        .faq-item-icon {
+            width: 24px;
+            height: 24px;
+            transition: transform var(--transition-base);
+        }
+
+        .faq-item.open .faq-item-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-item-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height var(--transition-slow);
+        }
+
+        .faq-item.open .faq-item-answer {
+            max-height: 500px;
+        }
+
+        .faq-item-answer-inner {
+            padding: 0 var(--space-lg) var(--space-lg);
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           FINAL CTA SECTION
+           ============================================ */
+        .final-cta-section {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+            color: white;
+            text-align: center;
+        }
+
+        .final-cta-title {
+            color: white;
+            margin-bottom: var(--space-md);
+        }
+
+        .final-cta-text {
+            font-size: 1.125rem;
+            opacity: 0.9;
+            margin-bottom: var(--space-xl);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .final-cta-actions {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-md);
+            flex-wrap: wrap;
+            margin-bottom: var(--space-xl);
+        }
+
+        .final-cta-btn-primary {
+            background: white;
+            color: var(--color-primary);
+        }
+
+        .final-cta-btn-primary:hover {
+            background: var(--color-primary-bg);
+            color: var(--color-primary-dark);
+            transform: translateY(-2px);
+        }
+
+        .final-cta-btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .final-cta-btn-secondary:hover {
+            border-color: white;
+            color: white;
+        }
+
+        .final-cta-meta {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-xl);
+            flex-wrap: wrap;
+            opacity: 0.9;
+            font-size: 0.9375rem;
+        }
+
+        .final-cta-meta-item {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+        }
+
+        .final-cta-meta-item svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* ============================================
+           FOOTER
+           ============================================ */
+        .footer {
+            background: var(--color-surface);
+            border-top: 1px solid var(--color-border);
+            padding: var(--space-2xl) 0;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: var(--space-lg);
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            font-weight: 600;
+            color: var(--color-text);
+        }
+
+        .footer-logo svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .footer-copyright {
+            color: var(--color-text-muted);
+            font-size: 0.875rem;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: var(--space-lg);
+            list-style: none;
+        }
+
+        .footer-links a {
+            color: var(--color-text-secondary);
+            font-size: 0.875rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--color-primary);
+        }
+
+        @media (max-width: 640px) {
+            .footer-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* ============================================
+           RESPONSIVE UTILITIES
+           ============================================ */
+        @media (max-width: 768px) {
+            .section {
+                padding: var(--space-3xl) 0;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: var(--space-lg);
+            }
+            
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="navbar-inner">
+                <a href="#" class="navbar-logo">
+                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="8" fill="#6366f1"/>
+                        <path d="M16 8L20 12L16 16L12 12L16 8Z" fill="white"/>
+                        <path d="M16 16L20 20L16 24L12 20L16 16Z" fill="white" fill-opacity="0.6"/>
+                        <path d="M22 16L18 12L22 8V16Z" fill="white" fill-opacity="0.8"/>
+                        <path d="M10 16L14 20L10 24V16Z" fill="white" fill-opacity="0.8"/>
+                    </svg>
+                    <span>Gemini<span class="navbar-logo-accent">Prompts</span></span>
+                </a>
+                
+                <ul class="navbar-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#whats-inside">What's Inside</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                
+                <div class="navbar-cta">
+                    <a href="#pricing" class="btn btn-primary btn-sm">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="hero-badge-dot"></span>
+                        <span>Instant Digital Download</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Turn Gemini Into Your <span class="text-gradient">Daily Business Assistant</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        50+ battle-tested prompts that automate your admin tasks, content creation, customer service, marketing planning, and business workflows. Copy. Paste. Done.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#pricing" class="btn btn-primary btn-lg">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M10 2a8 8 0 100 16 8 8 0 000-16zM8 7.5a1.5 1.5 0 113 0 1.5 1.5 0 01-3 0zM9.5 10a1.5 1.5 0 10-3 0 1.5 1.5 0 003 0z"/>
+                            </svg>
+                            Get Instant Access
+                        </a>
+                        <a href="#whats-inside" class="btn btn-secondary btn-lg">
+                            See What's Inside
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <div class="hero-stat-value">50+</div>
+                            <div class="hero-stat-label">Ready-to-Use Prompts</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-stat-value">7</div>
+                            <div class="hero-stat-label">Business Categories</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-value">5 min</div>
+                            <div class="hero-stat-label">To First Results</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-prompt-preview">
+                            <div class="hero-prompt-preview-header">
+                                <span class="hero-prompt-dot"></span>
+                                <span class="hero-prompt-dot"></span>
+                                <span class="hero-prompt-dot"></span>
+                            </div>
+                            <div class="hero-prompt-text">Create a complete email follow-up sequence for a prospect in the <span class="hero-prompt-highlight">[STAGE OF SALES FUNNEL]</span> stage. Create emails that build relationships, address objections, and move toward conversion.
+
+<span class="hero-prompt-highlight">PROSPECT INFORMATION:</span>
+- Prospect Name: <span class="hero-prompt-highlight">[NAME]</span>
+- Company: <span class="hero-prompt-highlight">[COMPANY NAME]</span>
+- Their Primary Challenge: <span class="hero-prompt-highlight">[PAIN POINT]</span>
+
+<span class="hero-prompt-highlight">EMAIL SEQUENCE OVERVIEW:</span>
+- Total emails: <span class="hero-prompt-highlight">[NUMBER]</span>
+- Goal: <span class="hero-prompt-highlight">[SPECIFIC GOAL]</span></div>
+                        </div>
+                        
+                        <div class="hero-floating-card hero-floating-card-1">
+                            <div class="hero-floating-card-icon">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="hero-floating-card-text">Ready in seconds</div>
+                                <div class="hero-floating-card-subtext">Professional results every time</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">The Problem</span>
+                <h2>Sound Familiar?</h2>
+                <p class="lead">You know Gemini can help your business, but you're stuck using it for basic Q&A instead of actual automation.</p>
+            </div>
+            
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="15" y1="9" x2="9" y2="15"/>
+                            <line x1="9" y1="9" x2="15" y2="15"/>
+                        </svg>
+                    </div>
+                    <h4 class="problem-card-title">Wasting Time on Repetitive Tasks</h4>
+                    <p class="problem-card-text">Every day you manually handle emails, admin work, and customer responses that could be automated with the right prompts.</p>
+                </div>
+                
+                <div class="problem-card">
+                    <div class="problem-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="15" y1="9" x2="9" y2="15"/>
+                            <line x1="9" y1="9" x2="15" y2="15"/>
+                        </svg>
+                    </div>
+                    <h4 class="problem-card-title">Generic AI Outputs</h4>
+                    <p class="problem-card-text">When you do use Gemini, the responses are generic, lack business context, and require heavy editing before you can use them.</p>
+                </div>
+                
+                <div class="problem-card">
+                    <div class="problem-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="15" y1="9" x2="9" y2="15"/>
+                            <line x1="9" y1="9" x2="15" y2="15"/>
+                        </svg>
+                    </div>
+                    <h4 class="problem-card-title">No Repeatable Workflows</h4>
+                    <p class="problem-card-text">You get value from Gemini occasionally, but there's no systematic approach to turn it into a reliable business tool.</p>
+                </div>
+                
+                <div class="problem-card">
+                    <div class="problem-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="15" y1="9" x2="9" y2="15"/>
+                            <line x1="9" y1="9" x2="15" y2="15"/>
+                        </svg>
+                    </div>
+                    <h4 class="problem-card-title">Starting From Scratch Daily</h4>
+                    <p class="problem-card-text">Every time you need Gemini for work, you spend precious minutes crafting the perfect prompt instead of getting results.</p>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: var(--space-2xl);">
+                <p class="lead">
+                    <strong>What if you had 50+ prompts ready to go for every business scenario?</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Inside Section -->
+    <section id="whats-inside" class="whats-inside-section section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What's Inside</span>
+                <h2>50+ Prompts Across 7 Business Categories</h2>
+                <p class="lead">Each prompt is professionally crafted, customizable, and ready to use immediately in Gemini.</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-card-header">
+                        <div class="category-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/>
+                                <rect x="9" y="3" width="6" height="4" rx="1"/>
+                                <path d="M9 12h6M9 16h6"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="category-card-title">Admin Task Prompts</h4>
+                            <span class="category-card-count">8 Prompts</span>
+                        </div>
+                    </div>
+                    <p class="category-card-description">Automate meeting summaries, scheduling, document processing, and daily operations.</p>
+                    <ul class="category-card-features">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Weekly meeting summarizer
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Daily schedule optimizer
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Project timeline generator
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-card-header">
+                        <div class="category-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="category-card-title">Content Repurposing</h4>
+                            <span class="category-card-count">7 Prompts</span>
+                        </div>
+                    </div>
+                    <p class="category-card-description">Transform one piece of content into multiple formats for different platforms.</p>
+                    <ul class="category-card-features">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Blog to social media series
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Case study converter
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Industry report sharable content
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-card-header">
+                        <div class="category-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="category-card-title">Customer Service</h4>
+                            <span class="category-card-count">8 Prompts</span>
+                        </div>
+                    </div>
+                    <p class="category-card-description">Handle inquiries, complaints, FAQs, and customer communications professionally.</p>
+                    <ul class="category-card-features">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Professional response templates
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Complaint resolution
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Knowledge base article generator
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-card-header">
+                        <div class="category-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="category-card-title">SOP Generator</h4>
+                            <span class="category-card-count">7 Prompts</span>
+                        </div>
+                    </div>
+                    <p class="category-card-description">Create standard operating procedures, onboarding docs, and quality control SOPs.</p>
+                    <ul class="category-card-features">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Complete SOP documents
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Employee onboarding workflows
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Emergency response procedures
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-card-header">
+                        <div class="category-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="category-card-title">Email Response</h4>
+                            <span class="category-card-count">7 Prompts</span>
+                        </div>
+                    </div>
+                    <p class="category-card-description">Generate professional emails for sales, customer onboarding, partnerships, and negotiations.</p>
+                    <ul class="category-card-features">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Sales follow-up sequences
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Partnership development
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Difficult conversation templates
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-card-header">
+                        <div class="category-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="16" y1="2" x2="16" y2="6"/>
+                                <line x1="8" y1="2" x2="8" y2="6"/>
+                                <line x1="3" y1="10" x2="21" y2="10"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="category-card-title">Marketing Calendar</h4>
+                            <span class="category-card-count">6 Prompts</span>
+                        </div>
+                    </div>
+                    <p class="category-card-description">Plan annual campaigns, seasonal content, editorial calendars, and multi-channel coordination.</p>
+                    <ul class="category-card-features">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Annual marketing calendar
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Campaign launch sequences
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Performance optimization
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-card-header">
+                        <div class="category-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/>
+                                <rect x="9" y="3" width="6" height="4" rx="1"/>
+                                <path d="M9 14l2 2 4-4"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="category-card-title">Workflow Checklists</h4>
+                            <span class="category-card-count">7 Prompts</span>
+                        </div>
+                    </div>
+                    <p class="category-card-description">Build systematic workflows for daily tasks, project management, client onboarding, and more.</p>
+                    <ul class="category-card-features">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Daily task management
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Project initiation workflows
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Month-end close procedures
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="bonus-bar">
+                <h3 class="bonus-bar-title">Premium Bonus: Copy-Paste Files + Workflow Maps</h3>
+                <p class="bonus-bar-text">Get the premium version for instant access to 50 individual .txt files and 5 visual workflow maps showing how to chain prompts together.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Why This Prompt Book</span>
+                <h2>Built for Real Business Use</h2>
+                <p class="lead">Every prompt is designed for immediate practical use, not theoretical exercises.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-card-title">Ready to Copy-Paste</h4>
+                    <p class="feature-card-text">Each prompt is self-contained with clear instructions. Just copy, customize the variables, and paste into Gemini.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 20V10M18 20V4M6 20v-4"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-card-title">Professional Quality</h4>
+                    <p class="feature-card-text">Written by business automation experts with battle-tested prompt structures that actually work in real scenarios.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-card-title">Complete Categories</h4>
+                    <p class="feature-card-text">From admin tasks to marketing planning, every prompt category covers a complete business function.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4v5h.582m0 0a8.001 8.001 0 0115.356 2M4.582 9H9m-4.418 0a8.003 8.003 0 0115.357-2m0 0H9"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-card-title">Workflow Integration</h4>
+                    <p class="feature-card-text">Premium version includes workflow maps showing how to chain prompts together for complex automation scenarios.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-card-title">Save Hours Weekly</h4>
+                    <p class="feature-card-text">Each prompt automates tasks that would take 15-30 minutes manually. 50 prompts = potential for significant time savings.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-card-title">Perpetual Updates</h4>
+                    <p class="feature-card-text">Get lifetime access to updates as we add new prompts and refine existing ones based on user feedback.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Pricing</span>
+                <h2>Choose Your Package</h2>
+                <p class="lead">One-time payment. Instant download. Lifetime access to updates.</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Starter Tier -->
+                <div class="pricing-card">
+                    <div class="pricing-card-header">
+                        <h3 class="pricing-card-title">Starter</h3>
+                        <p class="pricing-card-description">Everything you need to get started with Gemini automation</p>
+                    </div>
+                    
+                    <div class="pricing-card-price">
+                        <span class="pricing-card-price-value">$19</span>
+                        <span class="pricing-card-price-period">one-time</span>
+                    </div>
+                    
+                    <ul class="pricing-card-features">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            50+ comprehensive prompts
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            7 business category documents
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Detailed usage instructions
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Real-world examples included
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Customization guidelines
+                        </li>
+                        <li class="disabled">
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"/></svg>
+                            Individual prompt files
+                        </li>
+                        <li class="disabled">
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"/></svg>
+                            Workflow maps
+                        </li>
+                    </ul>
+                    
+                    <button class="btn btn-secondary pricing-card-cta" onclick="selectTier('starter')">
+                        Get Starter Edition
+                    </button>
+                    
+                    <p class="pricing-card-note">Perfect for individual use</p>
+                </div>
+                
+                <!-- Premium Tier -->
+                <div class="pricing-card featured">
+                    <span class="pricing-card-badge">Best Value</span>
+                    
+                    <div class="pricing-card-header">
+                        <h3 class="pricing-card-title">Premium</h3>
+                        <p class="pricing-card-description">Complete package with copy-paste files and workflow maps</p>
+                    </div>
+                    
+                    <div class="pricing-card-price">
+                        <span class="pricing-card-price-value">$47</span>
+                        <span class="pricing-card-price-period">one-time</span>
+                    </div>
+                    
+                    <ul class="pricing-card-features">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Everything in Starter
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            <strong>50 individual .txt files</strong>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            <strong>5 visual workflow maps</strong>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            <strong>Premium bonus documentation</strong>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Priority access to updates
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                            Bonus prompt variations
+                        </li>
+                    </ul>
+                    
+                    <button class="btn btn-primary pricing-card-cta" onclick="selectTier('premium')">
+                        Get Premium Edition
+                    </button>
+                    
+                    <p class="pricing-card-note">Save $19 vs. buying separately</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">FAQ</span>
+                <h2>Questions Answered</h2>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-item-question" onclick="toggleFaq(this)">
+                        <span>Do I need a paid Gemini subscription?</span>
+                        <svg class="faq-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-item-answer">
+                        <div class="faq-item-answer-inner">
+                            No, these prompts work with the free version of Gemini. However, if you have Gemini Advanced (paid), you'll get better results for complex workflows and longer prompts.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item-question" onclick="toggleFaq(this)">
+                        <span>How quickly will I see results?</span>
+                        <svg class="faq-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-item-answer">
+                        <div class="faq-item-answer-inner">
+                            You'll see results within minutes of purchasing. Simply copy a prompt, paste it into Gemini, customize the variables, and you'll have professional-quality output ready to use. Most users report saving 15-30 minutes per task immediately.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item-question" onclick="toggleFaq(this)">
+                        <span>What format are the documents?</span>
+                        <svg class="faq-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-item-answer">
+                        <div class="faq-item-answer-inner">
+                            Everything comes in professionally formatted Markdown files that you can read in any text editor, Notion, Obsidian, or converted to PDF/Word. The Premium version includes plain .txt files for instant copy-paste action.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item-question" onclick="toggleFaq(this)">
+                        <span>Can I use these for client work?</span>
+                        <svg class="faq-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-item-answer">
+                        <div class="faq-item-answer-inner">
+                            Yes! The Starter license allows personal and internal business use. The Premium license includes commercial use rights, making it perfect for consultants, agencies, and freelancers who want to automate their client work.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item-question" onclick="toggleFaq(this)">
+                        <span>Is there a refund policy?</span>
+                        <svg class="faq-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-item-answer">
+                        <div class="faq-item-answer-inner">
+                            Yes, we offer a 30-day money-back guarantee. If you're not completely satisfied with the prompts, just reach out and we'll issue a full refund, no questions asked.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item-question" onclick="toggleFaq(this)">
+                        <span>Will new prompts be added?</span>
+                        <svg class="faq-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-item-answer">
+                        <div class="faq-item-answer-inner">
+                            Yes! Both tiers include lifetime access to updates. We regularly add new prompts based on user feedback and emerging business automation needs. Premium users get priority access to new content.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section section">
+        <div class="container">
+            <h2 class="final-cta-title">Ready to Automate Your Business?</h2>
+            <p class="final-cta-text">
+                Stop wasting time on repetitive tasks. Get 50+ professional prompts that turn Gemini into your daily business assistant.
+            </p>
+            
+            <div class="final-cta-actions">
+                <a href="#pricing" class="btn btn-primary btn-lg final-cta-btn-primary">
+                    Get Instant Access Now
+                </a>
+                <a href="#whats-inside" class="btn btn-secondary btn-lg final-cta-btn-secondary">
+                    View Full Contents
+                </a>
+            </div>
+            
+            <div class="final-cta-meta">
+                <div class="final-cta-meta-item">
+                    <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5 9V7a4 4 0 118 0v2a4 4 0 01-8 0zM8 11a4 4 0 118 0v2H8v-2zm8-4a4 4 0 118 0v2h-8v-2zM8 11V9h8v2H8z"/></svg>
+                    Instant Download
+                </div>
+                <div class="final-cta-meta-item">
+                    <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                    30-Day Guarantee
+                </div>
+                <div class="final-cta-meta-item">
+                    <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5 9V7a4 4 0 118 0v2a4 4 0 01-8 0zM8 11a4 4 0 118 0v2H8v-2zm8-4a4 4 0 118 0v2h-8v-2zM8 11V9h8v2H8z"/></svg>
+                    Lifetime Updates
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-logo">
+                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="8" fill="#6366f1"/>
+                        <path d="M16 8L20 12L16 16L12 12L16 8Z" fill="white"/>
+                        <path d="M16 16L20 20L16 24L12 20L16 16Z" fill="white" fill-opacity="0.6"/>
+                    </svg>
+                    <span>GeminiPrompts</span>
+                </div>
+                
+                <p class="footer-copyright">
+                    2026 Gemini Business Automation Prompt Book. All rights reserved.
+                </p>
+                
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // FAQ accordion
+        function toggleFaq(button) {
+            const faqItem = button.parentElement;
+            const isOpen = faqItem.classList.contains('open');
+            
+            // Close all FAQ items
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('open');
+            });
+            
+            // Open clicked item if it was closed
+            if (!isOpen) {
+                faqItem.classList.add('open');
+            }
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const navHeight = navbar.offsetHeight;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Pricing tier selection (placeholder for actual checkout integration)
+        function selectTier(tier) {
+            // This would connect to your payment processor
+            alert(`Selected tier: ${tier.toUpperCase()}\n\nIn a production environment, this would redirect to your checkout page.\n\nStarter: $19\nPremium: $47`);
+        }
+    </script>
+</body>
+</html>

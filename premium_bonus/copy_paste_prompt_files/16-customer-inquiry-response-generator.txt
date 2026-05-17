@@ -1,0 +1,45 @@
+# Customer Inquiry Response Generator
+
+**Purpose**: Generate professional, empathetic responses to common customer inquiries.
+
+**Prompt**:
+I need you to draft a professional response to the following customer inquiry. The response should be helpful, empathetic, and solution-focused while maintaining our brand voice.
+
+Customer Information:
+- Customer Name: [NAME]
+- Customer Type: [NEW CUSTOMER/RETURNING CUSTOMER/POTENTIAL CUSTOMER]
+- Account Status: [IF APPLICABLE]
+
+Inquiry Details:
+- Subject/Topic: [SUBJECT LINE]
+- Inquiry Type: [GENERAL QUESTION/PRODUCT QUESTION/ORDER ISSUE/TECHNICAL SUPPORT/BILLING CONCERN/etc.]
+- Message/Question:
+  [PASTE THE CUSTOMER'S MESSAGE HERE]
+
+Previous Interactions (if any):
+[ANY RELEVANT HISTORY WITH THIS CUSTOMER]
+
+Response Tone Requirements:
+- Professional Level: [HIGHLY FORMAL/FORMAL/CONVERSATIONAL/FRIENDLY]
+- Empathy Level: [HIGH EMPHASIS ON VALIDATION/STANDARD EMPATHY/MINIMAL EMPATHY]
+- Problem-Solving Approach: [FULL RESOLUTION/FIRST RESPONSE WITH NEXT STEPS/ESCALATION TO TEAM]
+
+Please draft a response that includes:
+
+1. Appropriate Greeting: Personalized with customer name and acknowledgment of their message
+
+2. Empathy and Validation: Acknowledging their concern or question appropriately
+
+3. Core Response: Direct answer or solution to their inquiry
+
+4. Additional Value: Relevant tips, resources, or information that adds value
+
+5. Clear Call to Action: What step they should take next, if any
+
+6. Professional Sign-off: Appropriate closing with contact information
+
+Format the response as a ready-to-send email or message.
+
+---
+**Category**: Customer Service
+**Prompt #16 of 50**

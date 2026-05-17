@@ -1,0 +1,61 @@
+# Complete SOP Document Generator
+
+**Purpose**: Create comprehensive, professionally structured standard operating procedures for any business process.
+
+**Prompt**:
+Create a complete Standard Operating Procedure (SOP) document for the following business process. This document should be detailed enough for someone with no prior experience to successfully complete the task.
+
+SOP Basic Information:
+- Process Name: [NAME OF THE PROCESS]
+- Department: [DEPARTMENT OR TEAM RESPONSIBLE]
+- Document Owner: [PERSON OR ROLE]
+- Version Number: [CURRENT VERSION]
+- Effective Date: [DATE]
+- Review Frequency: [MONTHLY/QUARTERLY/ANNUALLY]
+
+Document Purpose:
+- Primary Objective: [WHAT THIS PROCESS ACHIEVES]
+- Scope: [WHAT IS AND IS NOT INCLUDED]
+- Applicability: [WHO SHOULD USE THIS SOP]
+
+Stakeholders:
+- Process Owner: [WHO OWNS AND MAINTAINS THIS PROCESS]
+- Primary Users: [WHO PERFORMS THIS PROCESS]
+- Approvers: [WHO MUST APPROVE COMPLETION]
+- Affected Parties: [WHO IS IMPACTED BY THIS PROCESS]
+
+Prerequisites:
+- Required Access/Permissions: [WHAT ACCESS IS NEEDED]
+- Required Training: [WHAT TRAINING IS REQUIRED]
+- Required Tools/Systems: [SOFTWARE, EQUIPMENT, OR TOOLS NEEDED]
+- Required Resources: [BUDGET, PEOPLE, TIME NEEDED]
+
+Process Overview:
+[Brief description of how the process works from start to finish]
+
+Detailed Steps:
+PHASE 1: [NAME OF INITIAL PHASE]
+- Step 1.1: [SPECIFIC ACTION]
+  - Sub-step A: [DETAIL]
+  - Sub-step B: [DETAIL]
+  - Expected Outcome: [WHAT SUCCESS LOOKS LIKE]
+  - Time Estimate: [HOW LONG THIS SHOULD TAKE]
+
+- Step 1.2: [SPECIFIC ACTION]
+[Continue for all phases]
+
+Decision Points and Branching Logic:
+- If [CONDITION A], then [PROCEED TO X]
+- If [CONDITION B], then [PROCEED TO Y]
+- If [COMPLICATION], then [ESCALATION PATH]
+
+Quality Standards:
+- What "done right" looks like: [QUALITY CRITERIA]
+- Common mistakes to avoid: [TYPICAL ERRORS]
+- Verification checkpoints: [HOW TO CHECK QUALITY]
+
+Please create a professional SOP document with clear sections, numbered steps, and professional formatting.
+
+---
+**Category**: SOP Generator
+**Prompt #24 of 50**

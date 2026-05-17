@@ -1,0 +1,33 @@
+# Business Document Summarizer
+
+**Purpose**: Extract key information from lengthy documents and present it in digestible formats.
+
+**Prompt**:
+I need you to read the following document and provide a comprehensive summary that I can use for business decision-making.
+
+Document Type: [CONTRACT/REPORT/Email/MEETING MINUTES/PROPOSAL]
+
+Original Document:
+[PASTE DOCUMENT CONTENT HERE]
+
+Please provide:
+
+1. Executive Summary (3-5 sentences): What is this document about in plain language?
+
+2. Key Points (bullet list): The most important information I need to know
+
+3. Action Items: What specifically needs to be done based on this document
+
+4. Important Dates and Deadlines: Any dates mentioned in the document
+
+5. Key People Involved: Names and their roles or positions mentioned
+
+6. Questions to Follow Up: Anything unclear that requires clarification
+
+7. Risk Assessment: Any potential concerns or red flags I should be aware of
+
+Format the output for quick scanning and business use. Use clear headings and structured lists.
+
+---
+**Category**: Admin Tasks
+**Customization**: Specify the document type to adjust the analysis framework. Add industry-specific context if needed.

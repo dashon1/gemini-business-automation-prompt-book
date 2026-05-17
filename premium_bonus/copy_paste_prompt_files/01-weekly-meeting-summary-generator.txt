@@ -1,0 +1,23 @@
+# Weekly Meeting Summary Generator
+
+**Purpose**: Transform raw meeting notes into professional summaries with action items and follow-ups.
+
+**Prompt**:
+Analyze the following meeting notes and create a structured weekly summary report. For each meeting discussed, identify:
+
+1. Key Discussion Points: What were the main topics covered?
+2. Decisions Made: What was agreed upon or decided during the meeting?
+3. Action Items: What specific tasks were assigned, to whom, and what is the deadline?
+4. Follow-Up Questions: What remains unresolved that requires further discussion?
+
+Format the output as a professional weekly summary with clear headings, bullet points, and a prioritized action item list at the end.
+
+Meeting Notes:
+[PASTE YOUR RAW MEETING NOTES HERE]
+
+Ensure the summary is professional, concise, and actionable. Use appropriate business language throughout.
+
+---
+**Category**: Admin Tasks
+**Prompts in Category**: 8 total
+**Customization**: Replace [PASTE YOUR RAW MEETING NOTES HERE] with your actual meeting notes. Specify meeting type (internal team, client, board) to adjust formality level.

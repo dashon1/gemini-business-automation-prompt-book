@@ -1,0 +1,42 @@
+# Meeting Agenda Builder
+
+**Purpose**: Create professional, comprehensive meeting agendas that keep discussions focused and productive.
+
+**Prompt**:
+Create a professional meeting agenda for the following meeting:
+
+Meeting Title: [NAME OF MEETING]
+Meeting Type: [TEAM STANDUP/PROJECT REVIEW/CLIENT CALL/BOARD MEETING/BRAINSTORMING SESSION/etc.]
+Date and Time: [DATE AND TIME]
+Duration: [LENGTH OF MEETING]
+Location/Virtual Link: [PHYSICAL LOCATION OR VIDEO CONFERENCE LINK]
+Facilitator: [NAME OF PERSON LEADING THE MEETING]
+Attendees: [LIST OF PARTICIPANTS WITH THEIR ROLES]
+
+Meeting Objectives:
+1. [PRIMARY OBJECTIVE]
+2. [SECONDARY OBJECTIVE]
+etc.
+
+Topics to Cover:
+1. [TOPIC 1]
+2. [TOPIC 2]
+etc.
+
+Pre-Meeting Preparation Required:
+[WHAT ATTENDEES SHOULD DO BEFORE THE MEETING]
+
+Please create a professional agenda document that includes:
+
+1. Meeting header with all logistical information
+2. Meeting objectives stated clearly
+3. A timed agenda with specific time allocations for each topic
+4. Pre-meeting preparation checklist
+5. Supporting materials needed (documents to review, data to prepare, etc.)
+6. Expected outcomes for each agenda item
+7. Any pre-read materials attendees should review
+
+Format this as a professional meeting agenda that can be distributed to all participants.
+
+---
+**Category**: Admin Tasks

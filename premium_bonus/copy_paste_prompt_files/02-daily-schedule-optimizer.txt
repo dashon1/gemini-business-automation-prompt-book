@@ -1,0 +1,34 @@
+# Daily Schedule Optimizer
+
+**Purpose**: Analyze your tasks and calendar to recommend the optimal schedule for maximum productivity.
+
+**Prompt**:
+I have the following tasks to complete today and a meeting schedule that I must work around. Please analyze my workload and create an optimized daily schedule that maximizes productivity while respecting the meeting times.
+
+My Working Hours: [YOUR WORKING HOURS, E.G., 9 AM TO 6 PM]
+Meeting Schedule:
+[LIST YOUR MEETINGS WITH TIMES]
+
+Tasks to Complete:
+[LIST ALL TASKS WITH ESTIMATED TIME REQUIRED]
+
+Priorities:
+1. [HIGHEST PRIORITY TASK]
+2. [SECOND PRIORITY]
+3. [THIRD PRIORITY]
+etc.
+
+My Energy Patterns: [DESCRIBE WHEN YOU WORK BEST, E.G., "MORNINGS ARE MY PEAK PRODUCTIVITY TIME"]
+
+Please create:
+1. An hour-by-hour schedule with specific time blocks
+2. Notes on why certain tasks are scheduled at specific times
+3. Buffer time recommendations between demanding tasks
+4. A final checklist of all tasks with checkboxes
+
+Format this as a professional daily planner document.
+
+---
+**Category**: Admin Tasks
+**Prompts in Category**: 8 total
+**Customization**: Fill in your working hours, meetings, tasks, priorities, and energy patterns for personalized recommendations.

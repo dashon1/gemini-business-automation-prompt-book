@@ -1,0 +1,8 @@
+# Git ignore
+node_modules/
+.DS_Store
+*.log
+.env
+
+# Exclude deploy folder from git (it's for temporary deployment)
+deploy/
